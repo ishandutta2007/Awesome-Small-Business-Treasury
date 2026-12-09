@@ -49,9 +49,9 @@ The **Small Business Treasury & Cash Management** market is estimated at **$12�
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each project's stargazers page. Click ★ to star directly!*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each project's stargazers page. Click ★ to star directly!*
 
-| ★ Stars | Project | Description | License | Primary Language |
+| ★ GitHub_Stars | Project | Description | License | Primary Language |
 |---------|---------|-------------|---------|------------------|
 | [![Apache Superset](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) **75.9k** | **[Apache Superset](https://github.com/apache/superset)** | Enterprise BI platform for real-time Treasury Command Centers — cash runway, burn rate, multi-bank liquidity dashboards | Apache-2.0 | Python |
 | [![Odoo](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) **56.4k** | **[Odoo](https://github.com/odoo/odoo)** | Modular ERP with automated bank sync, smart reconciliation rules, multi-currency FX revaluation, liquidity reporting | LGPL-3.0 | Python |
@@ -82,7 +82,7 @@ The **Small Business Treasury & Cash Management** market is estimated at **$12�
 
 ### 💪 Additional Strong Open-Source Options
 
-| ★ Stars | Project | Focus |
+| ★ GitHub_Stars | Project | Focus |
 |---------|---------|-------|
 | [![n8n](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) **40k+** | **[n8n](https://github.com/n8n-io/n8n)** | Workflow automation — daily bank balance digests to Slack, low-cash alerts, payment approval workflows |
 
@@ -92,7 +92,7 @@ The **Small Business Treasury & Cash Management** market is estimated at **$12�
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/free tier (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
@@ -102,7 +102,7 @@ The **Small Business Treasury & Cash Management** market is estimated at **$12�
 ## 📜 Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-- Pricing, valuations, and star counts are **approximate** (sourced from public data as of Dec 2024) and may change.
+- Pricing, valuations, and Stars_Counts are **approximate** (sourced from public data as of Dec 2024) and may change.
 - Always verify current pricing, terms, and compliance requirements directly with vendors/projects.
 
 ---
